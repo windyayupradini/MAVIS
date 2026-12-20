@@ -1425,10 +1425,6 @@ class ConditionInfo extends StatelessWidget {
         ),
         const SizedBox(height: 10),
       ],
-      const Text(
-        'Informasi gejala merujuk Bab II proposal (Ahmed dkk., 2023). Pencegahan dan penanganan merupakan panduan umum, bukan rekomendasi perlakuan spesifik.',
-        style: TextStyle(fontSize: 11, color: muted),
-      ),
     ],
   );
 }
